@@ -6,7 +6,12 @@
     "loop": "./src/test3_for.py:graph",
     "model": "./src/test4_model.py:graph",
     "memory": "./src/test5_memory.py:graph",
-    "stream": "./src/test6_streamOutput.py:graph"
+    "stream": "./src/test6_streamOutput.py:graph",
+    "rag": "./src/test7_rag.py:graph",
+    "multi_agent": "./src/test9_multi_agent.py:graph",
+    "human_in_loop": "./src/test10_human_in_loop.py:graph",
+    "store": "./src/test11_store.py:graph",
+    "time_travel": "./src/test12_time_travel.py:graph"
   },
   "env": "./.env",
   "dependencies": [
